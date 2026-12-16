@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,7 +1897,7 @@
           "ru": "Четыре корпуса вокруг сада"
         },
         "metin": {
-          "tr": "Görükle metrosuna yürüme mesafesinde, 168 daireli ve araçsız bahçeli bir proje. Katmanların üzerine gelin: konum, bahçe, bloklar ve daireler. İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "Görükle metrosuna yürüme mesafesinde, 168 daireli ve araçsız bahçeli bir proje. Katmanların üzerine gelin: konum, bahçe, bloklar ve daireler.",
           "en": "A 168-flat project with a car-free garden, within walking distance of Gorukle metro. Hover over the layers: location, garden, blocks and flats. Content is fictional; images are representative.",
           "ar": "مشروع من 168 شقة بحديقة خالية من السيارات على مسافة مشي من مترو غوروكله. مرّر فوق الطبقات: الموقع والحديقة والمباني والشقق. المحتوى افتراضي والصور تمثيلية.",
           "de": "Ein Projekt mit 168 Wohnungen und autofreiem Garten, fußläufig zur Görükle-Metro. Fahren Sie über die Schichten: Lage, Garten, Blöcke und Wohnungen. Die Inhalte sind fiktiv; die Bilder sind symbolisch.",
@@ -3626,7 +3626,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Bursa Nilüfer’de dört bloklu, bahçe merkezli kurgusal konut projesi. İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "Bursa Nilüfer’de dört bloklu, bahçe merkezli kurgusal konut projesi.",
           "en": "A fictional four-block, garden-centred housing project in Nilufer, Bursa. Content is fictional; images are representative.",
           "ar": "مشروع سكني افتراضي من أربعة مبانٍ حول حديقة في نيلوفر، بورصة. المحتوى افتراضي والصور تمثيلية.",
           "de": "Fiktives Wohnprojekt mit vier Blöcken und Gartenfokus in Nilüfer, Bursa. Inhalt ist fiktiv; Bilder sind repräsentativ.",
@@ -3650,7 +3650,7 @@
         },
         "cta_url": "iletisim",
         "rightsText": {
-          "tr": "Tüm hakları saklıdır · Görseller temsilîdir.",
+          "tr": "",
           "en": "All rights reserved · Images are representative.",
           "ar": "جميع الحقوق محفوظة · الصور تمثيلية.",
           "de": "Alle Rechte vorbehalten · Die Bilder sind symbolisch.",
@@ -3674,7 +3674,7 @@
         "nlShow": true,
         "nlGonderim": "mailto",
         "about": {
-          "tr": "Çınarlı Bahçe demo temadır; içerik kurgusaldır, görseller temsilîdir.",
+          "tr": "",
           "en": "Cinarli Bahce is a demo theme; content is fictional and images are representative.",
           "ar": "تشينارلي باهتشه قالب تجريبي؛ المحتوى افتراضي والصور تمثيلية.",
           "de": "Çınarlı Bahçe ist ein Demo-Theme; Inhalte sind fiktiv, Bilder sind repräsentativ.",
@@ -3731,7 +3731,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3815,7 +3815,7 @@
           "ru": "Из квартиры в сад"
         },
         "metin": {
-          "tr": "Küçük resme dokunun; ayrıntı satırın altında açılır. İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "Küçük resme dokunun; ayrıntı satırın altında açılır.",
           "en": "Tap a thumbnail; the detail opens under its row. Content is fictional; images are representative.",
           "ar": "المس صورة مصغّرة؛ تُفتح التفاصيل أسفل صفّها. المحتوى افتراضي والصور تمثيلية.",
           "de": "Tippen Sie auf ein Vorschaubild; die Details öffnen sich unter der Zeile. Inhalt ist fiktiv; Bilder sind repräsentativ.",

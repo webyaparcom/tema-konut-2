@@ -1,7 +1,7 @@
 {
   "name": "Çınarlı Bahçe",
   "short_name": "Çınarlı Bahç",
-  "description": "Çınarlı Bahçe Konutları: Bursa Nilüfer’de dört bloklu, bahçe merkezli konut projesi. Kat ve daire seçimi, konum ve ulaşım. Demo site; içerik kurgusaldır.",
+  "description": "Çınarlı Bahçe Konutları: Bursa Nilüfer’de dört bloklu, bahçe merkezli konut projesi. Kat ve daire seçimi, konum ve ulaşım.; içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
